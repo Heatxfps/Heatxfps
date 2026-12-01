@@ -77,7 +77,7 @@ def main() -> None:
         rows = render_rows(photo)
 
     svg = start_svg(
-        WIDTH, HEIGHT, "Avatar de Heatxfps", "Retrato monocromático em ASCII.", ANIMATION, vertical_padding=4
+        WIDTH, HEIGHT, "Avatar de PandolfiX", "Retrato monocromático em ASCII.", ANIMATION, vertical_padding=4
     )
     svg += terminal_frame(WIDTH, HEIGHT, "avatar.ascii")
     svg += f"""  <defs>

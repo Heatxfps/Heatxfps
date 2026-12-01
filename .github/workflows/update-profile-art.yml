@@ -1,4 +1,4 @@
-name: Atualizar calendário do perfil
+name: Atualizar o perfil
 
 on:
   workflow_dispatch:
@@ -8,8 +8,11 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/update-profile-art.yml"
+      - "README.md"
+      - "data/featured-projects.json"
       - "scripts/fetch_contributions.py"
       - "scripts/render_heatmap_svg.py"
+      - "scripts/render_project_cards.py"
       - "scripts/svg_components.py"
 
 permissions:
@@ -26,6 +29,8 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.13"
@@ -33,13 +38,19 @@ jobs:
         run: |
           python scripts/fetch_contributions.py "$GITHUB_REPOSITORY_OWNER"
           python scripts/render_heatmap_svg.py
-      - name: Publicar atualização
-        run: |
           git add -- data/contributions.json assets/contrib-heatmap.svg
+      - name: Atualizar projetos em destaque
+        if: ${{ !cancelled() }}
+        run: |
+          python scripts/render_project_cards.py
+          git add -A -- README.md assets/projects
+      - name: Publicar atualização
+        if: ${{ !cancelled() }}
+        run: |
           if git diff --cached --quiet; then
-            echo "O calendário já está atualizado."
+            echo "O perfil já está atualizado."
             exit 0
           fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m 'Atualiza calendário de contribuições [skip ci]'
+            commit -m 'Atualiza o perfil [skip ci]'
           git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
