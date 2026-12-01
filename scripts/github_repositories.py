@@ -19,29 +19,20 @@ def is_public(repository: dict) -> bool:
     return repository["visibility"] == "public" and not repository.get("disabled")
 
 
-def fetch_repository_data(name: str, suffix: str = "") -> dict | None:
+def fetch_public_repository(name: str) -> dict | None:
     if not REPOSITORY_NAME.fullmatch(name):
         raise ValueError(f"Repositório inválido: {name!r}")
     try:
-        with github_response(f"/repos/{name}{suffix}") as response:
-            data = json.load(response)
+        with github_response(f"/repos/{name}") as response:
+            repository = json.load(response)
     except HTTPError as error:
         # Missing and private repositories both return 404 to public requests.
         if error.code in (404, 410):
             return None
         raise
-    if not isinstance(data, dict):
+    if not isinstance(repository, dict):
         raise ValueError(f"O GitHub retornou dados inesperados para {name}.")
-    return data
-
-
-def fetch_public_repository(name: str) -> dict | None:
-    repository = fetch_repository_data(name)
-    return repository if repository is not None and is_public(repository) else None
-
-
-def list_repository_languages(name: str) -> set[str]:
-    return set(fetch_repository_data(name, "/languages") or {})
+    return repository if is_public(repository) else None
 
 
 def list_public_repositories(owner: str) -> list[dict]:

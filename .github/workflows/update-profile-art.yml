@@ -48,7 +48,7 @@ jobs:
       - name: Atualizar ficha PandolfiX
         if: ${{ !cancelled() }}
         run: |
-          python scripts/make_info_card.py "$GITHUB_REPOSITORY_OWNER"
+          python scripts/make_info_card.py
           git add -- assets/info-card.svg
       - name: Atualizar projetos em destaque
         if: ${{ !cancelled() }}
