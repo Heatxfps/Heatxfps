@@ -1,12 +1,9 @@
 import json
-import re
 import textwrap
 from datetime import datetime
 from html import escape
-from itertools import count
-from urllib.error import HTTPError
-from urllib.request import Request, urlopen
 
+from github_repositories import REPOSITORY_NAME, fetch_public_repository, list_public_repositories
 from svg_components import ASSETS, INK, LINE, MINT, MUTED, ROOT, save_svg, start_svg
 
 WIDTH = 376
@@ -16,7 +13,6 @@ PROJECTS = ROOT / "data" / "featured-projects.json"
 README = ROOT / "README.md"
 START = "<!-- featured-projects:start -->"
 END = "<!-- featured-projects:end -->"
-REPOSITORY_NAME = re.compile(r"[a-zA-Z0-9-]+/[a-zA-Z0-9_.-]+")
 ANIMATION = """
     @media (prefers-reduced-motion: no-preference) {
       .details { animation: show-project 500ms ease-out 110ms both; }
@@ -25,48 +21,6 @@ ANIMATION = """
       from { opacity: 0; transform: translateY(5px); }
       to { opacity: 1; transform: translateY(0); }
     }"""
-
-
-def github_response(path: str):
-    request = Request(
-        f"https://api.github.com{path}",
-        headers={"Accept": "application/vnd.github+json", "User-Agent": "Profile-README-projects"},
-    )
-    return urlopen(request, timeout=18)
-
-
-def is_public(repository: dict) -> bool:
-    return repository["visibility"] == "public" and not repository.get("disabled")
-
-
-def fetch_public_repository(name: str) -> dict | None:
-    if not REPOSITORY_NAME.fullmatch(name):
-        raise ValueError(f"Repositório inválido: {name!r}")
-    try:
-        with github_response(f"/repos/{name}") as response:
-            repository = json.load(response)
-    except HTTPError as error:
-        # Missing and private repositories both return 404 to public requests.
-        if error.code in (404, 410):
-            return None
-        raise
-    return repository if is_public(repository) else None
-
-
-def list_public_repositories(owner: str) -> list[dict]:
-    if not re.fullmatch(r"[a-zA-Z0-9-]+", owner):
-        raise ValueError(f"Usuário do GitHub inválido: {owner!r}")
-    repositories = []
-    path = f"/users/{owner}/repos?type=owner&sort=created&direction=desc&per_page=100"
-    for page in count(1):
-        with github_response(f"{path}&page={page}") as response:
-            batch = json.load(response)
-            has_next_page = 'rel="next"' in response.headers.get("Link", "")
-        if not isinstance(batch, list):
-            raise ValueError("O GitHub não retornou uma lista de repositórios.")
-        repositories.extend(repository for repository in batch if is_public(repository))
-        if not has_next_page:
-            return repositories
 
 
 def collect_projects(config: dict) -> list[tuple[dict, str, str]]:
@@ -96,6 +50,7 @@ def collect_projects(config: dict) -> list[tuple[dict, str, str]]:
             projects.append((repository, repository["name"], description))
             included_ids.add(repository["id"])
 
+    projects.sort(key=lambda project: project[0]["stargazers_count"], reverse=True)
     return projects
 
 

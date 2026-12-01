@@ -11,6 +11,8 @@ on:
       - "README.md"
       - "data/featured-projects.json"
       - "scripts/fetch_contributions.py"
+      - "scripts/github_repositories.py"
+      - "scripts/make_info_card.py"
       - "scripts/render_heatmap_svg.py"
       - "scripts/render_project_cards.py"
       - "scripts/svg_components.py"
@@ -39,6 +41,11 @@ jobs:
           python scripts/fetch_contributions.py "$GITHUB_REPOSITORY_OWNER"
           python scripts/render_heatmap_svg.py
           git add -- data/contributions.json assets/contrib-heatmap.svg
+      - name: Atualizar ficha PandolfiX
+        if: ${{ !cancelled() }}
+        run: |
+          python scripts/make_info_card.py "$GITHUB_REPOSITORY_OWNER"
+          git add -- assets/info-card.svg
       - name: Atualizar projetos em destaque
         if: ${{ !cancelled() }}
         run: |

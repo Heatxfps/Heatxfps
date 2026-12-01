@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="./assets/avatar-ascii.svg" width="282" alt="Retrato em ASCII do avatar de PandolfiX">
-  <img src="./assets/info-card.svg" width="470" alt="PandolfiX desenvolve apps Android com Kotlin e Jetpack Compose e apps web com TypeScript e React">
+  <img src="./assets/info-card.svg" width="470" alt="Ficha PandolfiX com as linguagens dos repositórios públicos. Connecting ideas. Architecting systems. Building possibilities.">
 </p>
 
 <!-- Configure os destaques manuais e a descoberta de novos projetos em data/featured-projects.json. -->

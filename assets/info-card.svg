@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="470" height="284" viewBox="0 -4 470 284" role="img" aria-labelledby="title description" xml:lang="pt-BR">
   <title id="title">PandolfiX</title>
-  <desc id="description">Apps Android com Kotlin e Jetpack Compose e apps web com TypeScript e React.</desc>
+  <desc id="description">Connecting ideas. Architecting systems. Building possibilities. Linguagens dos repositórios públicos: Batchfile, CSS, Dockerfile, HTML, JavaScript, Kotlin, Python, Shell, TypeScript.</desc>
   <style>
     text {
       font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
@@ -23,16 +23,32 @@
     <circle cx="44" cy="19.5" r="3.25" fill="#56687a"/>
   </g>
   <text x="60" y="24" fill="#a8b7c7" font-size="12">perfil</text>
-  <text class="reveal" style="--delay:140ms" x="25" y="79" fill="#8ee9b6" font-size="14">$ whoami</text>
-  <text class="reveal" style="--delay:240ms" x="24" y="130" fill="#edf2f8" font-size="43" font-weight="700">PandolfiX</text>
-  <text class="reveal" style="--delay:340ms" x="26" y="158" fill="#a8b7c7" font-size="17">Desenvolvo apps Android e web.</text>
-  <path d="M25 182.5H445" stroke="#303e4d"/>
-  <g class="reveal" style="--delay:460ms" font-size="15">
-    <text x="25" y="213" fill="#8ee9b6">Android</text>
-    <text x="124" y="213" fill="#edf2f8">Kotlin · Jetpack Compose</text>
-  </g>
-  <g class="reveal" style="--delay:560ms" font-size="15">
-    <text x="25" y="245" fill="#8ee9b6">Web</text>
-    <text x="124" y="245" fill="#edf2f8">TypeScript · React</text>
+  <text class="reveal" style="--delay:140ms" x="25" y="64" fill="#8ee9b6" font-size="14">$ whoami</text>
+  <text class="reveal" style="--delay:240ms" x="24" y="107" fill="#edf2f8" font-size="43" font-weight="700">PandolfiX</text>
+  <text class="reveal" style="--delay:340ms" fill="#a8b7c7" font-size="15" xml:lang="en">
+    <tspan x="26" y="130">Connecting ideas. Architecting systems.</tspan>
+    <tspan x="26" y="148">Building possibilities.</tspan>
+  </text>
+  <path d="M25 161.5H445" stroke="#303e4d"/>
+  <g class="reveal" style="--delay:460ms">
+    <text x="25" y="179" fill="#a8b7c7" font-size="13">Linguagens dos repositórios públicos</text>
+    <rect x="25" y="189" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="35" y="205" fill="#8ee9b6" font-size="14">Batchfile</text>
+    <rect x="167" y="189" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="177" y="205" fill="#8ee9b6" font-size="14">CSS</text>
+    <rect x="309" y="189" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="319" y="205" fill="#8ee9b6" font-size="14">Dockerfile</text>
+    <rect x="25" y="215" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="35" y="231" fill="#8ee9b6" font-size="14">HTML</text>
+    <rect x="167" y="215" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="177" y="231" fill="#8ee9b6" font-size="14">JavaScript</text>
+    <rect x="309" y="215" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="319" y="231" fill="#8ee9b6" font-size="14">Kotlin</text>
+    <rect x="25" y="241" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="35" y="257" fill="#8ee9b6" font-size="14">Python</text>
+    <rect x="167" y="241" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="177" y="257" fill="#8ee9b6" font-size="14">Shell</text>
+    <rect x="309" y="241" width="134" height="23" rx="5" fill="#14241f" stroke="#31483f"/>
+    <text x="319" y="257" fill="#8ee9b6" font-size="14">TypeScript</text>
   </g>
 </svg>
