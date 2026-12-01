@@ -1,9 +1,8 @@
 import argparse
 import json
-import re
 from html import escape
 
-from github_repositories import github_pages, list_public_repositories
+from github_repositories import REPOSITORY_NAME, github_pages, list_public_repositories
 from svg_components import INK, LINE, MINT, MUTED, ROOT, save_svg, start_svg, terminal_frame
 
 WIDTH = 470
@@ -12,7 +11,8 @@ TAGLINE = ("Connecting ideas. Architecting systems.", "Building possibilities.")
 README = ROOT / "README.md"
 ACTIVITY = ROOT / "data" / "project-activity.json"
 FEATURED = ROOT / "data" / "featured-projects.json"
-PROFILE_ALT = re.compile(r'(<img\b[^>]*\bsrc="\./assets/info-card\.svg"[^>]*\balt=")[^"]*(")')
+PROFILE_START = "<!-- profile-card:start -->"
+PROFILE_END = "<!-- profile-card:end -->"
 ANIMATION = """
     @media (prefers-reduced-motion: no-preference) {
       .reveal { animation: show-line 360ms ease-out var(--delay) both; }
@@ -58,8 +58,26 @@ def project_title(repository: dict) -> str:
     return repository["name"]
 
 
-def render_card(project: str) -> str:
+def render_readme(readme: str, project: str, repository: str | None) -> str:
+    before, start, rest = readme.partition(PROFILE_START)
+    _, end, after = rest.partition(PROFILE_END)
+    if not start or not end or readme.count(PROFILE_START) != 1 or readme.count(PROFILE_END) != 1:
+        raise ValueError("O README precisa ter um único bloco para a ficha PandolfiX.")
+
+    alt = escape(f"PandolfiX. {' '.join(TAGLINE)} Agora, {project}.", quote=True)
+    image = f'<img src="./assets/info-card.svg" width="{WIDTH}" alt="{alt}">'
+    if repository:
+        if not REPOSITORY_NAME.fullmatch(repository):
+            raise ValueError(f"O GitHub retornou um nome de repositório inválido: {repository!r}")
+        tooltip = escape(f"Abrir {project} no GitHub", quote=True)
+        image = f'<a href="https://github.com/{repository}" title="{tooltip}">{image}</a>'
+    return f"{before}{start}\n  {image}\n  {end}{after}"
+
+
+def render_card(project: str, linked: bool) -> str:
     visible_project = project if len(project) <= 42 else project[:41].rstrip() + "…"
+    project_color = MINT if linked else INK
+    underline = ' text-decoration="underline"' if linked else ""
     svg = start_svg(
         WIDTH,
         HEIGHT,
@@ -77,7 +95,7 @@ def render_card(project: str) -> str:
   <path d="M30 183.5H440" stroke="{LINE}"/>
   <g class="reveal" style="--delay:380ms">
     <text x="31" y="210" fill="{MINT}" font-size="13" font-weight="700" letter-spacing="1.4">AGORA</text>
-    <text x="31" y="238" fill="{INK}" font-size="16">{escape(visible_project)}</text>
+    <text x="31" y="238" fill="{project_color}" font-size="16"{underline}>{escape(visible_project)}</text>
   </g>
 """
     return svg
@@ -90,14 +108,10 @@ def main() -> None:
 
     repository, activity = latest_public_project(args.usuario)
     project = project_title(repository) if repository else "Nenhum envio público registrado"
-    alt = escape(f"PandolfiX. {' '.join(TAGLINE)} Agora, {project}.", quote=True)
-    readme, replacements = PROFILE_ALT.subn(
-        lambda match: f"{match[1]}{alt}{match[2]}", README.read_text(encoding="utf-8")
-    )
-    if replacements != 1:
-        raise ValueError("O README precisa ter uma imagem da ficha PandolfiX.")
+    destination = repository["full_name"] if repository else None
+    readme = render_readme(README.read_text(encoding="utf-8"), project, destination)
 
-    save_svg("info-card.svg", render_card(project))
+    save_svg("info-card.svg", render_card(project, linked=destination is not None))
     ACTIVITY.write_text(json.dumps(activity, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     README.write_text(readme, encoding="utf-8", newline="\n")
     print(f"Projeto no AGORA: {project}")

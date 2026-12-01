@@ -4,7 +4,9 @@
 
 <p align="center">
   <img src="./assets/avatar-ascii.svg" width="282" alt="Retrato em ASCII do avatar de PandolfiX">
-  <img src="./assets/info-card.svg" width="470" alt="PandolfiX. Connecting ideas. Architecting systems. Building possibilities. Agora, Barbearia Roque.">
+  <!-- profile-card:start -->
+  <a href="https://github.com/Heatxfps/barbearia-roque" title="Abrir Barbearia Roque no GitHub"><img src="./assets/info-card.svg" width="470" alt="PandolfiX. Connecting ideas. Architecting systems. Building possibilities. Agora, Barbearia Roque."></a>
+  <!-- profile-card:end -->
 </p>
 
 <!-- Configure os destaques manuais e a descoberta de novos projetos em data/featured-projects.json. -->

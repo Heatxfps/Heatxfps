@@ -31,6 +31,6 @@
   <path d="M30 183.5H440" stroke="#303e4d"/>
   <g class="reveal" style="--delay:380ms">
     <text x="31" y="210" fill="#8ee9b6" font-size="13" font-weight="700" letter-spacing="1.4">AGORA</text>
-    <text x="31" y="238" fill="#edf2f8" font-size="16">Barbearia Roque</text>
+    <text x="31" y="238" fill="#8ee9b6" font-size="16" text-decoration="underline">Barbearia Roque</text>
   </g>
 </svg>
