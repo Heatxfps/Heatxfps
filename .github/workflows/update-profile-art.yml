@@ -1,0 +1,45 @@
+name: Atualizar calendário do perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-profile-art.yml"
+      - "scripts/fetch_contributions.py"
+      - "scripts/render_heatmap_svg.py"
+      - "scripts/svg_components.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-calendar
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Gerar calendário
+        run: |
+          python scripts/fetch_contributions.py "$GITHUB_REPOSITORY_OWNER"
+          python scripts/render_heatmap_svg.py
+      - name: Publicar atualização
+        run: |
+          git add -- data/contributions.json assets/contrib-heatmap.svg
+          if git diff --cached --quiet; then
+            echo "O calendário já está atualizado."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Atualiza calendário de contribuições [skip ci]'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
