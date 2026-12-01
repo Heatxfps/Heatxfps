@@ -7,7 +7,7 @@
   <img src="./assets/info-card.svg" width="470" alt="PandolfiX desenvolve apps Android com Kotlin e Jetpack Compose e apps web com TypeScript e React">
 </p>
 
-<!-- Edite data/featured-projects.json para escolher os projetos em destaque. -->
+<!-- Configure os destaques manuais e a descoberta de novos projetos em data/featured-projects.json. -->
 <!-- featured-projects:start -->
 
 ### Projetos em destaque

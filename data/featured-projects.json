@@ -1,12 +1,20 @@
-[
-  {
-    "repository": "Heatxfps/bloqueio",
-    "title": "Bloqueio",
-    "description": "App Android para limitar Reels e Shorts e manter o foco."
+{
+  "automatic": {
+    "owner": "Heatxfps",
+    "created_since": "2026-12-01T22:03:08Z"
   },
-  {
-    "repository": "Heatxfps/barbearia-roque",
-    "title": "Barbearia Roque",
-    "description": "Aplicativo web instalável para a Barbearia Roque, em Nova Venécia."
-  }
-]
+  "featured": [
+    {
+      "repository": "Heatxfps/bloqueio",
+      "id": 1459064914,
+      "title": "Bloqueio",
+      "description": "App Android para limitar Reels e Shorts e manter o foco."
+    },
+    {
+      "repository": "Heatxfps/barbearia-roque",
+      "id": 1463260631,
+      "title": "Barbearia Roque",
+      "description": "Aplicativo web instalável para a Barbearia Roque, em Nova Venécia."
+    }
+  ]
+}
