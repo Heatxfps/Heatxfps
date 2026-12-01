@@ -10,11 +10,15 @@ on:
       - ".github/workflows/update-profile-art.yml"
       - "README.md"
       - "data/featured-projects.json"
+      - "scripts/fetch_avatar.py"
       - "scripts/fetch_contributions.py"
       - "scripts/github_repositories.py"
+      - "scripts/make_ascii_svg.py"
       - "scripts/make_info_card.py"
+      - "scripts/prep_photo.py"
       - "scripts/render_heatmap_svg.py"
       - "scripts/render_project_cards.py"
+      - "scripts/requirements-portrait.txt"
       - "scripts/svg_components.py"
 
 permissions:
@@ -51,6 +55,21 @@ jobs:
         run: |
           python scripts/render_project_cards.py
           git add -A -- README.md assets/projects
+      - name: Conferir avatar do GitHub
+        id: avatar
+        if: ${{ !cancelled() }}
+        run: python scripts/fetch_avatar.py "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/avatar"
+      - name: Atualizar retrato ASCII
+        if: ${{ !cancelled() && steps.avatar.outputs.changed == 'true' }}
+        env:
+          U2NET_HOME: ${{ runner.temp }}/avatar-models
+          OMP_NUM_THREADS: "3"
+        run: |
+          python -m pip install -r scripts/requirements-portrait.txt
+          python scripts/prep_photo.py "$RUNNER_TEMP/avatar/original" "$RUNNER_TEMP/avatar/preparado.png"
+          python scripts/make_ascii_svg.py "$RUNNER_TEMP/avatar/preparado.png"
+          cp -- "$RUNNER_TEMP/avatar/avatar.sha256" data/avatar.sha256
+          git add -- assets/avatar-ascii.svg data/avatar.sha256
       - name: Publicar atualização
         if: ${{ !cancelled() }}
         run: |

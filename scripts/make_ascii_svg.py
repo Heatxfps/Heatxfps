@@ -1,18 +1,19 @@
 import argparse
 from html import escape
+from itertools import groupby
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageFilter
 
 from svg_components import save_svg, start_svg, terminal_frame
 
 WIDTH = 282
 HEIGHT = 276
-CHAR_WIDTH = 3.45
-ROW_HEIGHT = 4.35
-MAX_COLUMNS = 72
-MAX_ROWS = 49
-RAMP = " .`:-=+*o#%@"
+CHAR_WIDTH = 3
+ROW_HEIGHT = 3.58
+FONT_SIZE = 5.25
+RAMP = ".'-:;+*ox#%@"
+SHADES = ("#465e5a", "#638679", "#80a99a", "#a0c4b5", "#c1ddce", "#e6f4ec")
 
 ANIMATION = """
     .cursor { opacity: 0; }
@@ -35,33 +36,56 @@ ANIMATION = """
     }"""
 
 
+def prepared_image(photo: Image.Image) -> Image.Image:
+    if "A" in photo.getbands() or "transparency" in photo.info:
+        return photo.convert("RGBA")
+    # Earlier versions prepared grayscale images on a white background.
+    gray = photo.convert("L")
+    alpha = gray.point(lambda value: min(255, (255 - value) * 8))
+    return Image.merge("RGBA", (gray, gray, gray, alpha))
+
+
+def ascii_cell(value: int, alpha: int) -> tuple[str, int]:
+    if alpha < 30:
+        return " ", 0
+    tone = (value / 255) ** 0.81 * (alpha / 255) ** 0.62
+    return RAMP[round(tone * (len(RAMP) - 1))], round(tone * (len(SHADES) - 1))
+
+
 def render_rows(photo: Image.Image) -> str:
-    scale = min(MAX_COLUMNS * CHAR_WIDTH / photo.width, MAX_ROWS * ROW_HEIGHT / photo.height)
+    scale = min(250 / photo.width, 220 / photo.height)
     columns = max(1, round(photo.width * scale / CHAR_WIDTH))
     rows = max(1, round(photo.height * scale / ROW_HEIGHT))
-    grid = photo.convert("L").resize((columns, rows), Image.Resampling.LANCZOS)
+    grid = prepared_image(photo).resize((columns, rows), Image.Resampling.LANCZOS)
+    luminance = grid.getchannel("R").filter(ImageFilter.UnsharpMask(radius=0.75, percent=160, threshold=3))
+    alpha = grid.getchannel("A")
     origin_x = (WIDTH - columns * CHAR_WIDTH) / 2
     origin_y = (39 + HEIGHT - rows * ROW_HEIGHT) / 2
     markup = []
 
     for row in range(rows):
-        line = "".join(
-            RAMP[round((1 - grid.getpixel((column, row)) / 255) ** 1.17 * (len(RAMP) - 1))]
+        cells = [
+            ascii_cell(luminance.getpixel((column, row)), alpha.getpixel((column, row)))
             for column in range(columns)
-        ).rstrip()
-        glyphs = line.lstrip()
-        if not glyphs:
+        ]
+        visible = [column for column, (glyph, _) in enumerate(cells) if glyph != " "]
+        if not visible:
             continue
+        first, last = visible[0], visible[-1] + 1
+        glyphs = "".join(
+            f'<tspan fill="{SHADES[shade]}">{escape("".join(glyph for glyph, _ in run))}</tspan>'
+            for shade, run in groupby(cells[first:last], key=lambda cell: cell[1])
+        )
 
-        x = origin_x + (len(line) - len(glyphs)) * CHAR_WIDTH
+        x = origin_x + first * CHAR_WIDTH
         y = origin_y + row * ROW_HEIGHT
-        width = len(glyphs) * CHAR_WIDTH
-        markup.append(f"""    <g style="--delay:{100 + row * 26}ms">
+        width = (last - first) * CHAR_WIDTH
+        markup.append(f"""    <g style="--delay:{90 + row * 19}ms">
       <g class="ink">
-        <text x="{x:.2f}" y="{y + 4:.2f}" textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">{escape(glyphs)}</text>
+        <text x="{x:.2f}" y="{y + 3.6:.2f}" textLength="{width:.2f}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">{glyphs}</text>
       </g>
       <g transform="translate({x:.2f} {y:.2f})">
-        <rect class="cursor" style="--travel:{width:.2f}px" width="2.7" height="4.2" fill="#a8f2c7"/>
+        <rect class="cursor" style="--travel:{width:.2f}px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>""")
 
@@ -77,17 +101,15 @@ def main() -> None:
         rows = render_rows(photo)
 
     svg = start_svg(
-        WIDTH, HEIGHT, "Avatar de PandolfiX", "Retrato monocromático em ASCII.", ANIMATION, vertical_padding=4
+        WIDTH,
+        HEIGHT,
+        "Avatar de PandolfiX",
+        "Retrato em ASCII do avatar público de PandolfiX.",
+        ANIMATION,
+        vertical_padding=4,
     )
     svg += terminal_frame(WIDTH, HEIGHT, "avatar.ascii")
-    svg += f"""  <defs>
-    <radialGradient id="portrait-light" gradientTransform="translate(.5 .5) scale(.5 .55) translate(-.5 -.5)">
-      <stop offset="0" stop-color="#8ee9b6" stop-opacity=".08"/>
-      <stop offset="1" stop-color="#8ee9b6" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect x="7" y="40" width="268" height="227" fill="url(#portrait-light)"/>
-  <g fill="#c4e6d2" font-size="5.85" aria-hidden="true">
+    svg += f"""  <g font-size="{FONT_SIZE}" text-rendering="geometricPrecision" aria-hidden="true">
 {rows}
   </g>
 """

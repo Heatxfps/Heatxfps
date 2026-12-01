@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="282" height="284" viewBox="0 -4 282 284" role="img" aria-labelledby="title description" xml:lang="pt-BR">
   <title id="title">Avatar de PandolfiX</title>
-  <desc id="description">Retrato monocromático em ASCII.</desc>
+  <desc id="description">Retrato em ASCII do avatar público de PandolfiX.</desc>
   <style>
     text {
       font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
@@ -34,404 +34,493 @@
     <circle cx="44" cy="19.5" r="3.25" fill="#56687a"/>
   </g>
   <text x="60" y="24" fill="#a8b7c7" font-size="12">avatar.ascii</text>
-  <defs>
-    <radialGradient id="portrait-light" gradientTransform="translate(.5 .5) scale(.5 .55) translate(-.5 -.5)">
-      <stop offset="0" stop-color="#8ee9b6" stop-opacity=".08"/>
-      <stop offset="1" stop-color="#8ee9b6" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect x="7" y="40" width="268" height="227" fill="url(#portrait-light)"/>
-  <g fill="#c4e6d2" font-size="5.85" aria-hidden="true">
-    <g style="--delay:100ms">
+  <g font-size="5.25" text-rendering="geometricPrecision" aria-hidden="true">
+    <g style="--delay:90ms">
       <g class="ink">
-        <text x="132.38" y="54.93" textLength="44.85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:--------`..</text>
+        <text x="126.00" y="51.91" textLength="45.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">--</tspan><tspan fill="#80a99a">;;;++;;:;;</tspan><tspan fill="#638679">--&#x27;</tspan></text>
       </g>
-      <g transform="translate(132.38 50.93)">
-        <rect class="cursor" style="--travel:44.85px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(126.00 48.31)">
+        <rect class="cursor" style="--travel:45.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:126ms">
+    <g style="--delay:109ms">
       <g class="ink">
-        <text x="118.57" y="59.28" textLength="62.10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.`:-=-=**o+-=+===`</text>
+        <text x="117.00" y="55.49" textLength="63.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;++</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o**</tspan><tspan fill="#80a99a">+++</tspan><tspan fill="#a0c4b5">*oo</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">-</tspan></text>
       </g>
-      <g transform="translate(118.57 55.28)">
-        <rect class="cursor" style="--travel:62.10px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(117.00 51.89)">
+        <rect class="cursor" style="--travel:63.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:152ms">
+    <g style="--delay:128ms">
       <g class="ink">
-        <text x="111.67" y="63.63" textLength="75.90" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:==+****+*o=-**+-===`</text>
+        <text x="108.00" y="59.07" textLength="75.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">**ooo</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#638679">&#x27;:</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#80a99a">+;++;;;</tspan><tspan fill="#638679">--</tspan></text>
       </g>
-      <g transform="translate(111.67 59.63)">
-        <rect class="cursor" style="--travel:75.90px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(108.00 55.47)">
+        <rect class="cursor" style="--travel:75.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:178ms">
+    <g style="--delay:147ms">
       <g class="ink">
-        <text x="104.77" y="67.98" textLength="86.25" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.`--=***ooo*o**oooo+--+=`</text>
+        <text x="102.00" y="62.65" textLength="87.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:::</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#638679">::</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">x*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-</tspan></text>
       </g>
-      <g transform="translate(104.77 63.98)">
-        <rect class="cursor" style="--travel:86.25px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(102.00 59.05)">
+        <rect class="cursor" style="--travel:87.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:166ms">
+      <g class="ink">
+        <text x="96.00" y="66.23" textLength="99.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">*oo</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#638679">-:</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+;:</tspan><tspan fill="#638679">:-</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#638679">::</tspan><tspan fill="#80a99a">+:</tspan></text>
+      </g>
+      <g transform="translate(96.00 62.63)">
+        <rect class="cursor" style="--travel:99.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:185ms">
+      <g class="ink">
+        <text x="93.00" y="69.81" textLength="105.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@%</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">&#x27;&#x27;-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">::</tspan><tspan fill="#80a99a">;;;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">--&#x27;--:</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*oo</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#80a99a">;</tspan></text>
+      </g>
+      <g transform="translate(93.00 66.21)">
+        <rect class="cursor" style="--travel:105.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
     <g style="--delay:204ms">
       <g class="ink">
-        <text x="101.32" y="72.33" textLength="93.15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`:-=*ooooooo#######o**+==:`</text>
+        <text x="87.00" y="73.39" textLength="114.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;;;:</tspan><tspan fill="#638679">::&#x27;&#x27;&#x27;---&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-&#x27;:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">+++</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">ooo</tspan><tspan fill="#80a99a">;</tspan></text>
       </g>
-      <g transform="translate(101.32 68.33)">
-        <rect class="cursor" style="--travel:93.15px" width="2.7" height="4.2" fill="#a8f2c7"/>
-      </g>
-    </g>
-    <g style="--delay:230ms">
-      <g class="ink">
-        <text x="97.87" y="76.68" textLength="103.50" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`:-+*oooooo*oooooo#oo*%o*o+-`.</text>
-      </g>
-      <g transform="translate(97.87 72.68)">
-        <rect class="cursor" style="--travel:103.50px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(87.00 69.79)">
+        <rect class="cursor" style="--travel:114.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:256ms">
+    <g style="--delay:223ms">
       <g class="ink">
-        <text x="90.97" y="81.03" textLength="113.85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.::=**oo#o**o#%%%oooo**+o####*-:.</text>
+        <text x="84.00" y="76.97" textLength="120.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:-&#x27;&#x27;::--</tspan><tspan fill="#465e5a">&#x27;.&#x27;</tspan><tspan fill="#638679">&#x27;--:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">;++</tspan><tspan fill="#a0c4b5">**oo</tspan><tspan fill="#80a99a">:</tspan></text>
       </g>
-      <g transform="translate(90.97 77.03)">
-        <rect class="cursor" style="--travel:113.85px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(84.00 73.37)">
+        <rect class="cursor" style="--travel:120.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:282ms">
+    <g style="--delay:242ms">
       <g class="ink">
-        <text x="90.97" y="85.38" textLength="113.85" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-`=***ooooo#%###%ooo#*+oo%#ooo*-`</text>
+        <text x="81.00" y="80.55" textLength="126.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">%@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">::-</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">:+;;;+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+:;</tspan><tspan fill="#638679">:-&#x27;:</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#80a99a">:+</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#80a99a">+</tspan></text>
       </g>
-      <g transform="translate(90.97 81.38)">
-        <rect class="cursor" style="--travel:113.85px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(81.00 76.95)">
+        <rect class="cursor" style="--travel:126.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:308ms">
+    <g style="--delay:261ms">
       <g class="ink">
-        <text x="84.07" y="89.73" textLength="124.20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.`:-oo+*#o#o#%o*#%%#o##%%%%##oo**+-.</text>
+        <text x="78.00" y="84.13" textLength="132.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#a0c4b5">*</tspan><tspan fill="#e6f4ec">@%</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:::&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:&#x27;</tspan><tspan fill="#465e5a">....</tspan><tspan fill="#638679">:::</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">:-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">&#x27;&#x27;-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#80a99a">+</tspan></text>
       </g>
-      <g transform="translate(84.07 85.73)">
-        <rect class="cursor" style="--travel:124.20px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(78.00 80.53)">
+        <rect class="cursor" style="--travel:132.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:334ms">
+    <g style="--delay:280ms">
       <g class="ink">
-        <text x="84.07" y="94.08" textLength="127.65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:-oo*#%#o*o#o+o#%%%#%#o#%%%#ooo*+=:.</text>
+        <text x="75.00" y="87.71" textLength="135.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">:+</tspan><tspan fill="#638679">-::::</tspan><tspan fill="#80a99a">:;;;</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">.&#x27;&#x27;.</tspan><tspan fill="#638679">&#x27;&#x27;</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#638679">-:</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">:---</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">*o*</tspan></text>
       </g>
-      <g transform="translate(84.07 90.08)">
-        <rect class="cursor" style="--travel:127.65px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(75.00 84.11)">
+        <rect class="cursor" style="--travel:135.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:360ms">
+    <g style="--delay:299ms">
       <g class="ink">
-        <text x="84.07" y="98.43" textLength="127.65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">``-+o###ooo##**#%##%%%%#%%%##oooo*+:.</text>
+        <text x="72.00" y="91.29" textLength="141.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#638679">::::&#x27;--</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">:&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+:+</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#638679">-&#x27;&#x27;---:</tspan><tspan fill="#80a99a">:;:</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">x*</tspan></text>
       </g>
-      <g transform="translate(84.07 94.43)">
-        <rect class="cursor" style="--travel:127.65px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(72.00 87.69)">
+        <rect class="cursor" style="--travel:141.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:386ms">
+    <g style="--delay:318ms">
       <g class="ink">
-        <text x="80.62" y="102.78" textLength="131.10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.-:+#%#o#%#%%#ooo#+=++++o*o####%##o*-.</text>
+        <text x="66.00" y="94.87" textLength="147.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#465e5a"> </tspan><tspan fill="#638679">:</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">:---:--:</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#465e5a">&#x27;&#x27;.&#x27;</tspan><tspan fill="#638679">-:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">--</tspan><tspan fill="#465e5a">...</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-----</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">:+:</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">++</tspan></text>
       </g>
-      <g transform="translate(80.62 98.78)">
-        <rect class="cursor" style="--travel:131.10px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 91.27)">
+        <rect class="cursor" style="--travel:147.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:412ms">
+    <g style="--delay:337ms">
       <g class="ink">
-        <text x="80.62" y="107.12" textLength="131.10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:-+ooo#%%%%%##o*=-::---+*:-=+#%%%o++`</text>
+        <text x="66.00" y="98.45" textLength="150.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-:</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#638679">::&#x27;</tspan><tspan fill="#80a99a">;+</tspan><tspan fill="#638679">---</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:-</tspan><tspan fill="#80a99a">;:</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">--</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">--</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">--</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">&#x27;&#x27;-::</tspan><tspan fill="#80a99a">;;+++;;+;</tspan></text>
       </g>
-      <g transform="translate(80.62 103.12)">
-        <rect class="cursor" style="--travel:131.10px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 94.85)">
+        <rect class="cursor" style="--travel:150.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:438ms">
+    <g style="--delay:356ms">
       <g class="ink">
-        <text x="80.62" y="111.48" textLength="131.10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.--:+ooo#%%%%#%o+=-::----*:..:*%%##++:</text>
+        <text x="66.00" y="102.03" textLength="153.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">&#x27;</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">&#x27;&#x27;-</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">:--&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">&#x27;&#x27;---</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;:;</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">.&#x27;.&#x27;&#x27;</tspan><tspan fill="#638679">::-&#x27;-</tspan><tspan fill="#80a99a">:;+;</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan></text>
       </g>
-      <g transform="translate(80.62 107.48)">
-        <rect class="cursor" style="--travel:131.10px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 98.43)">
+        <rect class="cursor" style="--travel:153.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:464ms">
+    <g style="--delay:375ms">
       <g class="ink">
-        <text x="80.62" y="115.83" textLength="131.10" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:-`-*#oo#%###%%o+=-:::--:=+`.:*%%oo*+`</text>
+        <text x="66.00" y="105.61" textLength="153.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">*xo</tspan><tspan fill="#638679">:-</tspan><tspan fill="#465e5a">.&#x27;&#x27;</tspan><tspan fill="#80a99a">;;+</tspan><tspan fill="#638679">:&#x27;-&#x27;</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#638679">::</tspan><tspan fill="#465e5a">&#x27;.&#x27;&#x27;&#x27;&#x27;&#x27;&#x27;..</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.&#x27;&#x27;.</tspan><tspan fill="#638679">&#x27;-::</tspan><tspan fill="#80a99a">;;;</tspan><tspan fill="#638679">:-:</tspan><tspan fill="#80a99a">;;+;</tspan></text>
       </g>
-      <g transform="translate(80.62 111.83)">
-        <rect class="cursor" style="--travel:131.10px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 102.01)">
+        <rect class="cursor" style="--travel:153.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:490ms">
+    <g style="--delay:394ms">
       <g class="ink">
-        <text x="77.17" y="120.18" textLength="134.55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.=:-#**%oo###%%#o=-::``::-:=+::+%%o**=.</text>
+        <text x="63.00" y="109.19" textLength="156.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">;;;</tspan><tspan fill="#638679">-::</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">::</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">:&#x27;---</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-:</tspan><tspan fill="#465e5a">&#x27;&#x27;&#x27;&#x27;</tspan><tspan fill="#638679">----:::</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#638679">:-</tspan><tspan fill="#80a99a">;++</tspan></text>
       </g>
-      <g transform="translate(77.17 116.18)">
-        <rect class="cursor" style="--travel:134.55px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 105.59)">
+        <rect class="cursor" style="--travel:156.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:516ms">
+    <g style="--delay:413ms">
       <g class="ink">
-        <text x="80.62" y="124.53" textLength="127.65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-:+o-*%%###%##oo*++-:```::`:++*##ooo-</text>
+        <text x="63.00" y="112.77" textLength="156.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">&#x27;..</tspan><tspan fill="#638679">&#x27;:-</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">--</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;--</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*xxooooo</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">&#x27;&#x27;</tspan><tspan fill="#465e5a">&#x27;&#x27;..</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan></text>
       </g>
-      <g transform="translate(80.62 120.53)">
-        <rect class="cursor" style="--travel:127.65px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 109.17)">
+        <rect class="cursor" style="--travel:156.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:542ms">
+    <g style="--delay:432ms">
       <g class="ink">
-        <text x="77.17" y="128.88" textLength="134.55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:-#=-*o#%o=+*+=+*ooo*=```::..-*##o##=.</text>
+        <text x="63.00" y="116.35" textLength="156.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">:-</tspan><tspan fill="#80a99a">++;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">&#x27;-::-</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#c1ddce">xx##xx</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">:&#x27;</tspan><tspan fill="#465e5a">....&#x27;</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">*</tspan></text>
       </g>
-      <g transform="translate(77.17 124.88)">
-        <rect class="cursor" style="--travel:134.55px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 112.75)">
+        <rect class="cursor" style="--travel:156.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:568ms">
+    <g style="--delay:451ms">
       <g class="ink">
-        <text x="77.17" y="133.23" textLength="141.45" lengthAdjust="spacingAndGlyphs" xml:space="preserve">-++*-==+%%=`-=+*o#++o+*-`-*oo+-*%###*+=:.</text>
+        <text x="66.00" y="119.93" textLength="156.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">--------&#x27;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#a0c4b5">ox</tspan><tspan fill="#c1ddce">x###xx</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">xx</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">@@@@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">..&#x27;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">:+</tspan><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">:</tspan></text>
       </g>
-      <g transform="translate(77.17 129.23)">
-        <rect class="cursor" style="--travel:141.45px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 116.33)">
+        <rect class="cursor" style="--travel:156.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:594ms">
+    <g style="--delay:470ms">
       <g class="ink">
-        <text x="77.17" y="137.57" textLength="141.45" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.+-+=:-*%#:`:--=++=*o**+-=oo+=-+o#o*-```.</text>
+        <text x="63.00" y="123.51" textLength="159.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">.</tspan><tspan fill="#638679">:</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;:</tspan><tspan fill="#638679">---</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-:</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#c1ddce">x##xxxxx#</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#e6f4ec">%@@@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">...</tspan><tspan fill="#638679">:&#x27;:</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+</tspan></text>
       </g>
-      <g transform="translate(77.17 133.57)">
-        <rect class="cursor" style="--travel:141.45px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 119.91)">
+        <rect class="cursor" style="--travel:159.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:620ms">
+    <g style="--delay:489ms">
       <g class="ink">
-        <text x="80.62" y="141.93" textLength="124.20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`=*+.:=o=``:::--=+**#*::+**`--=:**-`</text>
+        <text x="60.00" y="127.09" textLength="162.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:-</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">-:--</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">::</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#c1ddce">xx#xxxxx##</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">@@@%</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">..&#x27;</tspan><tspan fill="#638679">::-</tspan><tspan fill="#80a99a">;;;</tspan><tspan fill="#638679">:</tspan></text>
       </g>
-      <g transform="translate(80.62 137.93)">
-        <rect class="cursor" style="--travel:124.20px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(60.00 123.49)">
+        <rect class="cursor" style="--travel:162.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:646ms">
+    <g style="--delay:508ms">
       <g class="ink">
-        <text x="80.62" y="146.28" textLength="124.20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.=+o::-:::::::---==*+-:`-=-:``::=*=.</text>
+        <text x="60.00" y="130.67" textLength="159.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">----::</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan><tspan fill="#a0c4b5">oox</tspan><tspan fill="#c1ddce">xx###xxxx%x</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">-::-:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*</tspan></text>
       </g>
-      <g transform="translate(80.62 142.28)">
-        <rect class="cursor" style="--travel:124.20px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(60.00 127.07)">
+        <rect class="cursor" style="--travel:159.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:672ms">
+    <g style="--delay:527ms">
       <g class="ink">
-        <text x="80.62" y="150.62" textLength="124.20" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:==#%#+.`--------=+=--:.`::`..=-..``</text>
+        <text x="57.00" y="134.25" textLength="165.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#a0c4b5">xo</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">:;</tspan><tspan fill="#638679">----</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-&#x27;-&#x27;</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">x#</tspan><tspan fill="#e6f4ec">%%</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">%%</tspan><tspan fill="#c1ddce">###xx</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">:;</tspan><tspan fill="#638679">::</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan></text>
       </g>
-      <g transform="translate(80.62 146.62)">
-        <rect class="cursor" style="--travel:124.20px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(57.00 130.65)">
+        <rect class="cursor" style="--travel:165.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:546ms">
+      <g class="ink">
+        <text x="60.00" y="137.83" textLength="159.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">:</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;&#x27;.</tspan><tspan fill="#638679">&#x27;-:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@@%%%</tspan><tspan fill="#c1ddce">##xx</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">----:-</tspan><tspan fill="#80a99a">+:</tspan></text>
+      </g>
+      <g transform="translate(60.00 134.23)">
+        <rect class="cursor" style="--travel:159.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:565ms">
+      <g class="ink">
+        <text x="60.00" y="141.41" textLength="159.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">.</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">-:</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">&#x27;-</tspan><tspan fill="#80a99a">;+</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">--</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">%%</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">%%%@@@%</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;&#x27;----</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#80a99a">+</tspan></text>
+      </g>
+      <g transform="translate(60.00 137.81)">
+        <rect class="cursor" style="--travel:159.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:584ms">
+      <g class="ink">
+        <text x="60.00" y="144.99" textLength="162.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#a0c4b5">x</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+;;</tspan><tspan fill="#638679">--</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#638679">:</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#80a99a">+;:;;;+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">%%%</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">%@@@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+</tspan></text>
+      </g>
+      <g transform="translate(60.00 141.39)">
+        <rect class="cursor" style="--travel:162.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:603ms">
+      <g class="ink">
+        <text x="57.00" y="148.57" textLength="171.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#80a99a">:+</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#465e5a">.&#x27;.</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%x</tspan><tspan fill="#a0c4b5">o**</tspan><tspan fill="#638679">::-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">%@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">**</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">--</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#80a99a">:;+</tspan></text>
+      </g>
+      <g transform="translate(57.00 144.97)">
+        <rect class="cursor" style="--travel:171.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:622ms">
+      <g class="ink">
+        <text x="57.00" y="152.15" textLength="174.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">o*</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">..&#x27;</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%x</tspan><tspan fill="#a0c4b5">oo*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">**</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">x%</tspan><tspan fill="#80a99a">+;:</tspan><tspan fill="#a0c4b5">o*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">;;+;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o*</tspan><tspan fill="#465e5a">&#x27;..</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;&#x27;</tspan><tspan fill="#638679">:</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;+:</tspan></text>
+      </g>
+      <g transform="translate(57.00 148.55)">
+        <rect class="cursor" style="--travel:174.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:641ms">
+      <g class="ink">
+        <text x="60.00" y="155.73" textLength="159.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:</tspan><tspan fill="#c1ddce">##</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#80a99a">:+</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#e6f4ec">@@%</tspan><tspan fill="#c1ddce">##</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">oo***</tspan><tspan fill="#80a99a">+;;++</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;+</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">--</tspan><tspan fill="#a0c4b5">*x</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">**</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">+;++;</tspan></text>
+      </g>
+      <g transform="translate(60.00 152.13)">
+        <rect class="cursor" style="--travel:159.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:660ms">
+      <g class="ink">
+        <text x="63.00" y="159.31" textLength="150.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">o*</tspan><tspan fill="#638679">-&#x27;</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@%</tspan><tspan fill="#c1ddce">###x#x</tspan><tspan fill="#a0c4b5">oxo*</tspan><tspan fill="#80a99a">+;;;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#638679">:-</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#638679">:</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#80a99a">:;</tspan></text>
+      </g>
+      <g transform="translate(63.00 155.71)">
+        <rect class="cursor" style="--travel:150.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:679ms">
+      <g class="ink">
+        <text x="63.00" y="162.89" textLength="150.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">##</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#c1ddce">%%#####x##x</tspan><tspan fill="#a0c4b5">oo**o</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#c1ddce">x#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#c1ddce">##x%#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#638679">:</tspan></text>
+      </g>
+      <g transform="translate(63.00 159.29)">
+        <rect class="cursor" style="--travel:150.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
     <g style="--delay:698ms">
       <g class="ink">
-        <text x="80.62" y="154.98" textLength="106.95" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.=+#%@+ `:----:::=+-:::.`::`.``</text>
+        <text x="63.00" y="166.47" textLength="147.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%%#x</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">xxxx</tspan><tspan fill="#a0c4b5">xoxoooo</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x#</tspan><tspan fill="#e6f4ec">%%@</tspan><tspan fill="#c1ddce">%xx</tspan><tspan fill="#a0c4b5">**</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan></text>
       </g>
-      <g transform="translate(80.62 150.98)">
-        <rect class="cursor" style="--travel:106.95px" width="2.7" height="4.2" fill="#a8f2c7"/>
-      </g>
-    </g>
-    <g style="--delay:724ms">
-      <g class="ink">
-        <text x="84.07" y="159.32" textLength="100.05" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:=#%@=.:::--::::-+-=-:..`````</text>
-      </g>
-      <g transform="translate(84.07 155.32)">
-        <rect class="cursor" style="--travel:100.05px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 162.87)">
+        <rect class="cursor" style="--travel:147.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:750ms">
+    <g style="--delay:717ms">
       <g class="ink">
-        <text x="84.07" y="163.68" textLength="96.60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">--o#%=.:`:--::::-=oo=:..``.`</text>
+        <text x="63.00" y="170.05" textLength="153.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">+</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#465e5a">....</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">xxxxxxxx</tspan><tspan fill="#a0c4b5">oo**o</tspan><tspan fill="#c1ddce">xxxx</tspan><tspan fill="#e6f4ec">%@%%</tspan><tspan fill="#c1ddce">x%</tspan><tspan fill="#e6f4ec">@%%@</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">. </tspan><tspan fill="#80a99a">;++;</tspan><tspan fill="#638679">:</tspan></text>
       </g>
-      <g transform="translate(84.07 159.68)">
-        <rect class="cursor" style="--travel:96.60px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 166.45)">
+        <rect class="cursor" style="--travel:153.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:776ms">
+    <g style="--delay:736ms">
       <g class="ink">
-        <text x="84.07" y="168.03" textLength="96.60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">==*#%=`::::--=+++*#o*-....`.</text>
+        <text x="63.00" y="173.63" textLength="150.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">xxx</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">xxxx#x</tspan><tspan fill="#a0c4b5">o*o</tspan><tspan fill="#c1ddce">xxxx%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">##%</tspan><tspan fill="#e6f4ec">%@@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#465e5a">    </tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">:</tspan></text>
       </g>
-      <g transform="translate(84.07 164.03)">
-        <rect class="cursor" style="--travel:96.60px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 170.03)">
+        <rect class="cursor" style="--travel:150.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:802ms">
+    <g style="--delay:755ms">
       <g class="ink">
-        <text x="84.07" y="172.38" textLength="93.15" lengthAdjust="spacingAndGlyphs" xml:space="preserve">::o%#--:::---+oo*o*=*=-`..`</text>
+        <text x="63.00" y="177.21" textLength="129.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">.</tspan><tspan fill="#a0c4b5">*x</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#e6f4ec">@%</tspan><tspan fill="#c1ddce">#xxxxxx#####</tspan><tspan fill="#a0c4b5">x*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">x#%xx%</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">###</tspan><tspan fill="#e6f4ec">%@@%</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#80a99a">;</tspan></text>
       </g>
-      <g transform="translate(84.07 168.38)">
-        <rect class="cursor" style="--travel:93.15px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 173.61)">
+        <rect class="cursor" style="--travel:129.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:828ms">
+    <g style="--delay:774ms">
       <g class="ink">
-        <text x="80.62" y="176.72" textLength="96.60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.==o#+:-=-:--===****=---=.`.</text>
+        <text x="66.00" y="180.79" textLength="120.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#a0c4b5">*</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%x##xxxx####xx</tspan><tspan fill="#a0c4b5">**</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#x##</tspan><tspan fill="#e6f4ec">%@@%</tspan><tspan fill="#c1ddce">%#%%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">x</tspan></text>
       </g>
-      <g transform="translate(80.62 172.72)">
-        <rect class="cursor" style="--travel:96.60px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 177.19)">
+        <rect class="cursor" style="--travel:120.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:854ms">
+    <g style="--delay:793ms">
       <g class="ink">
-        <text x="84.07" y="181.07" textLength="89.70" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`=+*``-==--===-=++-=-:-:`.</text>
+        <text x="63.00" y="184.37" textLength="120.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%x##xxxx######x</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">#%</tspan><tspan fill="#e6f4ec">@%%%%@@%</tspan></text>
       </g>
-      <g transform="translate(84.07 177.07)">
-        <rect class="cursor" style="--travel:89.70px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 180.77)">
+        <rect class="cursor" style="--travel:120.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:880ms">
+    <g style="--delay:812ms">
       <g class="ink">
-        <text x="80.62" y="185.43" textLength="89.70" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.-o%+ :-=++=======++=:..`.</text>
+        <text x="63.00" y="187.95" textLength="120.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#c1ddce">x%</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:-</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#####xxxx######x</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">::</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#c1ddce">x%</tspan><tspan fill="#e6f4ec">@@%%@@@</tspan><tspan fill="#a0c4b5">o</tspan></text>
       </g>
-      <g transform="translate(80.62 181.43)">
-        <rect class="cursor" style="--travel:89.70px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 184.35)">
+        <rect class="cursor" style="--travel:120.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:906ms">
+    <g style="--delay:831ms">
       <g class="ink">
-        <text x="77.17" y="189.78" textLength="89.70" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`*@%@:.--==+++====-=+=:`::</text>
+        <text x="63.00" y="191.53" textLength="117.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x####xxxxx</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">***</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@@@@@@@%</tspan></text>
       </g>
-      <g transform="translate(77.17 185.78)">
-        <rect class="cursor" style="--travel:89.70px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 187.93)">
+        <rect class="cursor" style="--travel:117.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:932ms">
+    <g style="--delay:850ms">
       <g class="ink">
-        <text x="73.72" y="194.12" textLength="96.60" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`+%%@= :-===++***+=::`.`.*%-</text>
+        <text x="66.00" y="195.11" textLength="114.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">.&#x27;.</tspan><tspan fill="#80a99a">:</tspan><tspan fill="#c1ddce">x#####xxxxx</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:::--</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@@@@@@</tspan><tspan fill="#a0c4b5">*</tspan></text>
       </g>
-      <g transform="translate(73.72 190.12)">
-        <rect class="cursor" style="--travel:96.60px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 191.51)">
+        <rect class="cursor" style="--travel:114.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:958ms">
+    <g style="--delay:869ms">
       <g class="ink">
-        <text x="66.82" y="198.47" textLength="106.95" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:=#%@o.`--====++*o*+==-::`#%#=</text>
+        <text x="66.00" y="198.69" textLength="111.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">:</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#465e5a">.&#x27;&#x27;</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x##xxxxx</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;+</tspan><tspan fill="#a0c4b5">x*ox</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@@@%</tspan></text>
       </g>
-      <g transform="translate(66.82 194.47)">
-        <rect class="cursor" style="--travel:106.95px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(66.00 195.09)">
+        <rect class="cursor" style="--travel:111.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:984ms">
+    <g style="--delay:888ms">
       <g class="ink">
-        <text x="63.37" y="202.82" textLength="117.30" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`-+o%%#-`:---====+++====-:.`%%##=.</text>
+        <text x="63.00" y="202.27" textLength="114.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">%x</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">xxxx</tspan><tspan fill="#a0c4b5">ooxo</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">::</tspan><tspan fill="#80a99a">::</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#a0c4b5">*</tspan></text>
       </g>
-      <g transform="translate(63.37 198.82)">
-        <rect class="cursor" style="--travel:117.30px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 198.67)">
+        <rect class="cursor" style="--travel:114.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1010ms">
+    <g style="--delay:907ms">
       <g class="ink">
-        <text x="56.47" y="207.18" textLength="127.65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.:+**o%%*-:---========:`..`..`#%%#o*-</text>
+        <text x="63.00" y="205.85" textLength="111.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">::</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">##</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">xoooo</tspan><tspan fill="#c1ddce">x#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*oo</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">**o</tspan><tspan fill="#e6f4ec">%@</tspan><tspan fill="#c1ddce">#</tspan></text>
       </g>
-      <g transform="translate(56.47 203.18)">
-        <rect class="cursor" style="--travel:127.65px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 202.25)">
+        <rect class="cursor" style="--travel:111.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1036ms">
+    <g style="--delay:926ms">
       <g class="ink">
-        <text x="53.02" y="211.53" textLength="141.45" lengthAdjust="spacingAndGlyphs" xml:space="preserve">:=oo*o#%%*=----===-==-::````..:o%%%oo#*-.</text>
+        <text x="69.00" y="209.43" textLength="102.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">xx</tspan><tspan fill="#a0c4b5">oo*o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">ooo**o</tspan><tspan fill="#c1ddce">xx</tspan><tspan fill="#a0c4b5">o**</tspan><tspan fill="#c1ddce">#%#</tspan><tspan fill="#e6f4ec">%%%</tspan><tspan fill="#c1ddce">#%</tspan><tspan fill="#e6f4ec">@%</tspan></text>
       </g>
-      <g transform="translate(53.02 207.53)">
-        <rect class="cursor" style="--travel:141.45px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(69.00 205.83)">
+        <rect class="cursor" style="--travel:102.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1062ms">
+    <g style="--delay:945ms">
       <g class="ink">
-        <text x="46.12" y="215.88" textLength="155.25" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.-*o#o*##%%*===--===--=-:``::`.`=o%%%#oo##o-.</text>
+        <text x="63.00" y="213.01" textLength="108.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">oo*</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">xooo**oo**oo</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">%@@@@%</tspan><tspan fill="#638679">:</tspan></text>
       </g>
-      <g transform="translate(46.12 211.88)">
-        <rect class="cursor" style="--travel:155.25px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(63.00 209.41)">
+        <rect class="cursor" style="--travel:108.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1088ms">
+    <g style="--delay:964ms">
       <g class="ink">
-        <text x="39.22" y="220.22" textLength="172.50" lengthAdjust="spacingAndGlyphs" xml:space="preserve">.-=o#%#oo#%%%o===--=+=-:--::::```-+o%%%#ooo####*:.</text>
+        <text x="60.00" y="216.59" textLength="108.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#465e5a">....</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@%</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">oo**</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*ox</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">xoooo*</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#638679">-</tspan></text>
       </g>
-      <g transform="translate(39.22 216.22)">
-        <rect class="cursor" style="--travel:172.50px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(60.00 212.99)">
+        <rect class="cursor" style="--travel:108.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1114ms">
+    <g style="--delay:983ms">
       <g class="ink">
-        <text x="32.32" y="224.57" textLength="186.30" lengthAdjust="spacingAndGlyphs" xml:space="preserve">`=+ooo#####%%%%#++=::-=+-`:--==:`:-=*o%%%#ooo####%%*=`</text>
+        <text x="54.00" y="220.17" textLength="111.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">..&#x27;..</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">xxooo**</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#a0c4b5">oooox</tspan><tspan fill="#c1ddce">x##x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">xx#%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#465e5a">.</tspan></text>
       </g>
-      <g transform="translate(32.32 220.57)">
-        <rect class="cursor" style="--travel:186.30px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(54.00 216.57)">
+        <rect class="cursor" style="--travel:111.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1140ms">
+    <g style="--delay:1002ms">
       <g class="ink">
-        <text x="32.32" y="228.93" textLength="196.65" lengthAdjust="spacingAndGlyphs" xml:space="preserve">**o%o########%%%#+-:::-+-`:-=+=``:==*#@%%%oooo####%##o*-.</text>
+        <text x="51.00" y="223.75" textLength="120.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">...</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">ooooo**</tspan><tspan fill="#80a99a">+;;+</tspan><tspan fill="#a0c4b5">**o</tspan><tspan fill="#c1ddce">x##</tspan><tspan fill="#e6f4ec">@@@@@@</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">::</tspan></text>
       </g>
-      <g transform="translate(32.32 224.93)">
-        <rect class="cursor" style="--travel:196.65px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(51.00 220.15)">
+        <rect class="cursor" style="--travel:120.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1166ms">
+    <g style="--delay:1021ms">
       <g class="ink">
-        <text x="32.32" y="233.28" textLength="203.55" lengthAdjust="spacingAndGlyphs" xml:space="preserve">+o%%o########%##%%=```:-:.`-==-`:-==o%%%%##ooo#####%#o##o=`</text>
+        <text x="48.00" y="227.33" textLength="126.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#a0c4b5">o</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">ooooo***</tspan><tspan fill="#80a99a">+;;;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#c1ddce">##</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@%</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan></text>
       </g>
-      <g transform="translate(32.32 229.28)">
-        <rect class="cursor" style="--travel:203.55px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(48.00 223.73)">
+        <rect class="cursor" style="--travel:126.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1040ms">
+      <g class="ink">
+        <text x="45.00" y="230.91" textLength="132.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">:</tspan><tspan fill="#e6f4ec">@@%</tspan><tspan fill="#a0c4b5">xoxoooooo***</tspan><tspan fill="#80a99a">++;:;</tspan><tspan fill="#a0c4b5">***</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">.&#x27;.</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan></text>
+      </g>
+      <g transform="translate(45.00 227.31)">
+        <rect class="cursor" style="--travel:132.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1059ms">
+      <g class="ink">
+        <text x="39.00" y="234.49" textLength="141.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:-</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#638679">-</tspan><tspan fill="#c1ddce">#%##</tspan><tspan fill="#a0c4b5">oxxooooooo****xo*</tspan><tspan fill="#80a99a">;;;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">.&#x27;&#x27;</tspan><tspan fill="#638679">--</tspan><tspan fill="#80a99a">;+</tspan></text>
+      </g>
+      <g transform="translate(39.00 230.89)">
+        <rect class="cursor" style="--travel:141.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1078ms">
+      <g class="ink">
+        <text x="39.00" y="238.07" textLength="147.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">&#x27;&#x27;&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#c1ddce">x#xx</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">xoooo</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">ooooo*x</tspan><tspan fill="#e6f4ec">%@@@@@@@%@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#465e5a">.&#x27;&#x27;</tspan><tspan fill="#638679">&#x27;-:</tspan><tspan fill="#80a99a">;+</tspan><tspan fill="#638679">:</tspan></text>
+      </g>
+      <g transform="translate(39.00 234.47)">
+        <rect class="cursor" style="--travel:147.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1097ms">
+      <g class="ink">
+        <text x="39.00" y="241.65" textLength="150.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:</tspan><tspan fill="#80a99a">:+;</tspan><tspan fill="#638679">&#x27;&#x27;</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#a0c4b5">*x</tspan><tspan fill="#c1ddce">x#x</tspan><tspan fill="#a0c4b5">x</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">ooooooxoooox</tspan><tspan fill="#c1ddce">x%%</tspan><tspan fill="#e6f4ec">%@%%%%@@</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#465e5a">..&#x27;</tspan><tspan fill="#638679">&#x27;-::::</tspan><tspan fill="#80a99a">:</tspan></text>
+      </g>
+      <g transform="translate(39.00 238.05)">
+        <rect class="cursor" style="--travel:150.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1116ms">
+      <g class="ink">
+        <text x="39.00" y="245.23" textLength="159.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">:-</tspan><tspan fill="#80a99a">+;</tspan><tspan fill="#638679">-&#x27;&#x27;</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#a0c4b5">*ox</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x#</tspan><tspan fill="#a0c4b5">xoooo</tspan><tspan fill="#c1ddce">xx</tspan><tspan fill="#a0c4b5">ooo</tspan><tspan fill="#c1ddce">xx##</tspan><tspan fill="#e6f4ec">%@</tspan><tspan fill="#c1ddce">%%</tspan><tspan fill="#e6f4ec">%%@@@</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#465e5a">&#x27;.&#x27;&#x27;</tspan><tspan fill="#638679">&#x27;-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:--:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:</tspan></text>
+      </g>
+      <g transform="translate(39.00 241.63)">
+        <rect class="cursor" style="--travel:159.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1135ms">
+      <g class="ink">
+        <text x="39.00" y="248.81" textLength="162.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">-&#x27;&#x27;&#x27;</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#a0c4b5">*ooooo</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#a0c4b5">xoooo</tspan><tspan fill="#c1ddce">x#x</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#c1ddce">x##%</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">%x#</tspan><tspan fill="#e6f4ec">%%%@</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">-</tspan><tspan fill="#80a99a">:;</tspan><tspan fill="#638679">:&#x27;-:-</tspan><tspan fill="#80a99a">;</tspan></text>
+      </g>
+      <g transform="translate(39.00 245.21)">
+        <rect class="cursor" style="--travel:162.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1154ms">
+      <g class="ink">
+        <text x="39.00" y="252.39" textLength="171.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:--&#x27;&#x27;&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">ooooo</tspan><tspan fill="#c1ddce">xx</tspan><tspan fill="#a0c4b5">oo*o</tspan><tspan fill="#c1ddce">x#x</tspan><tspan fill="#a0c4b5">xx</tspan><tspan fill="#c1ddce">x#%%###%</tspan><tspan fill="#e6f4ec">@%@%</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#638679">:</tspan><tspan fill="#465e5a">&#x27;&#x27;&#x27;</tspan><tspan fill="#638679">--:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:-&#x27;-&#x27;-:</tspan><tspan fill="#80a99a">;;</tspan></text>
+      </g>
+      <g transform="translate(39.00 248.79)">
+        <rect class="cursor" style="--travel:171.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
+      </g>
+    </g>
+    <g style="--delay:1173ms">
+      <g class="ink">
+        <text x="39.00" y="255.97" textLength="177.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:--&#x27;&#x27;&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">ooo*o</tspan><tspan fill="#c1ddce">xx</tspan><tspan fill="#a0c4b5">oo*o</tspan><tspan fill="#c1ddce">x##xxx##%#x#%%</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">%x</tspan><tspan fill="#a0c4b5">*</tspan><tspan fill="#80a99a">;;</tspan><tspan fill="#638679">-</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">&#x27;--:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">:---</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#638679">--&#x27;-</tspan><tspan fill="#80a99a">;</tspan></text>
+      </g>
+      <g transform="translate(39.00 252.37)">
+        <rect class="cursor" style="--travel:177.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
     <g style="--delay:1192ms">
       <g class="ink">
-        <text x="32.32" y="237.62" textLength="210.45" lengthAdjust="spacingAndGlyphs" xml:space="preserve">o#%##############@%*:`````:-==-:::-+%%%%%##o*o######%#oo###+:</text>
+        <text x="39.00" y="259.55" textLength="186.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">----&#x27;&#x27;&#x27;&#x27;</tspan><tspan fill="#465e5a">.</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#a0c4b5">x***x</tspan><tspan fill="#c1ddce">#x</tspan><tspan fill="#a0c4b5">xo**x</tspan><tspan fill="#c1ddce">#%xxxxxx</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x#%##x</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#80a99a">+++</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">&#x27;&#x27;--:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">::----:</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">-:</tspan><tspan fill="#80a99a">;;</tspan></text>
       </g>
-      <g transform="translate(32.32 233.62)">
-        <rect class="cursor" style="--travel:210.45px" width="2.7" height="4.2" fill="#a8f2c7"/>
-      </g>
-    </g>
-    <g style="--delay:1218ms">
-      <g class="ink">
-        <text x="32.32" y="241.97" textLength="217.35" lengthAdjust="spacingAndGlyphs" xml:space="preserve">##%##########%###%%@%*=:.`:---:::=o%%%%%%##o*oo#####%%#######+`</text>
-      </g>
-      <g transform="translate(32.32 237.97)">
-        <rect class="cursor" style="--travel:217.35px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(39.00 255.95)">
+        <rect class="cursor" style="--travel:186.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1244ms">
+    <g style="--delay:1211ms">
       <g class="ink">
-        <text x="32.32" y="246.32" textLength="217.35" lengthAdjust="spacingAndGlyphs" xml:space="preserve">#%%##############%%%%@%#*+====+*o%%%%%%%#%#o*ooo#####%%#######o</text>
+        <text x="39.00" y="263.13" textLength="192.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">-------&#x27;&#x27;</tspan><tspan fill="#465e5a">&#x27;</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">o</tspan><tspan fill="#c1ddce">x##x</tspan><tspan fill="#a0c4b5">o**o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">#xxx</tspan><tspan fill="#a0c4b5">o*o</tspan><tspan fill="#c1ddce">x</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">%#x</tspan><tspan fill="#a0c4b5">xo</tspan><tspan fill="#80a99a">++;</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">&#x27;&#x27;&#x27;-:</tspan><tspan fill="#80a99a">;</tspan><tspan fill="#638679">::-----:</tspan><tspan fill="#465e5a">..</tspan><tspan fill="#638679">-::</tspan><tspan fill="#80a99a">;;</tspan></text>
       </g>
-      <g transform="translate(32.32 242.32)">
-        <rect class="cursor" style="--travel:217.35px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(39.00 259.53)">
+        <rect class="cursor" style="--travel:192.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
-    <g style="--delay:1270ms">
+    <g style="--delay:1230ms">
       <g class="ink">
-        <text x="32.32" y="250.67" textLength="217.35" lengthAdjust="spacingAndGlyphs" xml:space="preserve">#%%###############%%%%%%%@%%%%%%%%%%%%@%####oooo#####%%#######o</text>
+        <text x="39.00" y="266.71" textLength="198.00" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#638679">---------</tspan><tspan fill="#465e5a">&#x27;.</tspan><tspan fill="#80a99a">+</tspan><tspan fill="#a0c4b5">*o</tspan><tspan fill="#c1ddce">#####</tspan><tspan fill="#a0c4b5">o*o</tspan><tspan fill="#c1ddce">%</tspan><tspan fill="#e6f4ec">@</tspan><tspan fill="#c1ddce">%#x</tspan><tspan fill="#a0c4b5">o**o</tspan><tspan fill="#c1ddce">#</tspan><tspan fill="#e6f4ec">%</tspan><tspan fill="#c1ddce">##x</tspan><tspan fill="#a0c4b5">oo</tspan><tspan fill="#80a99a">++</tspan><tspan fill="#465e5a">..&#x27;</tspan><tspan fill="#638679">&#x27;&#x27;&#x27;-:</tspan><tspan fill="#80a99a">;:</tspan><tspan fill="#638679">::------</tspan><tspan fill="#465e5a">.&#x27;</tspan><tspan fill="#638679">--:::</tspan><tspan fill="#80a99a">;</tspan></text>
       </g>
-      <g transform="translate(32.32 246.67)">
-        <rect class="cursor" style="--travel:217.35px" width="2.7" height="4.2" fill="#a8f2c7"/>
-      </g>
-    </g>
-    <g style="--delay:1296ms">
-      <g class="ink">
-        <text x="32.32" y="255.03" textLength="217.35" lengthAdjust="spacingAndGlyphs" xml:space="preserve">#%%#########%%%#o#%%%%%%%%%%%%%%%%%%%%%%%##ooooooo####%%######o</text>
-      </g>
-      <g transform="translate(32.32 251.03)">
-        <rect class="cursor" style="--travel:217.35px" width="2.7" height="4.2" fill="#a8f2c7"/>
-      </g>
-    </g>
-    <g style="--delay:1322ms">
-      <g class="ink">
-        <text x="32.32" y="259.38" textLength="217.35" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%%%######%%@@@@#o##%%%%%%%%%%%%%%%%%%%%%%##%%##ooo#o###%#######</text>
-      </g>
-      <g transform="translate(32.32 255.38)">
-        <rect class="cursor" style="--travel:217.35px" width="2.7" height="4.2" fill="#a8f2c7"/>
-      </g>
-    </g>
-    <g style="--delay:1348ms">
-      <g class="ink">
-        <text x="32.32" y="263.73" textLength="217.35" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%%%##%%%%%%%%%%%#o#%%#%%%%%%%%%%%%%%%%%%%##@@%%%%#####%%###o###</text>
-      </g>
-      <g transform="translate(32.32 259.73)">
-        <rect class="cursor" style="--travel:217.35px" width="2.7" height="4.2" fill="#a8f2c7"/>
+      <g transform="translate(39.00 263.11)">
+        <rect class="cursor" style="--travel:198.00px" width="2.4" height="3.5" fill="#a8f2c7"/>
       </g>
     </g>
   </g>
