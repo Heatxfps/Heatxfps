@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="./assets/avatar-ascii.svg" width="282" alt="Retrato em ASCII do avatar de PandolfiX">
-  <img src="./assets/info-card.svg" width="470" alt="PandolfiX. Connecting ideas. Architecting systems. Building possibilities. Agora, Agenda online para a Barbearia Roque.">
+  <img src="./assets/info-card.svg" width="470" alt="PandolfiX. Connecting ideas. Architecting systems. Building possibilities. Agora, Barbearia Roque.">
 </p>
 
 <!-- Configure os destaques manuais e a descoberta de novos projetos em data/featured-projects.json. -->

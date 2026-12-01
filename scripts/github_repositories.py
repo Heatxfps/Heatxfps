@@ -1,5 +1,6 @@
 import json
 import re
+from collections.abc import Iterator
 from itertools import count
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
@@ -35,17 +36,21 @@ def fetch_public_repository(name: str) -> dict | None:
     return repository if is_public(repository) else None
 
 
-def list_public_repositories(owner: str) -> list[dict]:
-    if not re.fullmatch(r"[a-zA-Z0-9-]+", owner):
-        raise ValueError(f"Usuário do GitHub inválido: {owner!r}")
-    repositories = []
-    path = f"/users/{owner}/repos?type=owner&sort=created&direction=desc&per_page=100"
+def github_pages(path: str) -> Iterator[dict]:
+    separator = "&" if "?" in path else "?"
     for page in count(1):
-        with github_response(f"{path}&page={page}") as response:
+        with github_response(f"{path}{separator}per_page=100&page={page}") as response:
             batch = json.load(response)
             has_next_page = 'rel="next"' in response.headers.get("Link", "")
         if not isinstance(batch, list):
-            raise ValueError("O GitHub não retornou uma lista de repositórios.")
-        repositories.extend(repository for repository in batch if is_public(repository))
+            raise ValueError(f"O GitHub não retornou uma lista para {path}.")
+        yield from batch
         if not has_next_page:
-            return repositories
+            return
+
+
+def list_public_repositories(owner: str) -> list[dict]:
+    if not re.fullmatch(r"[a-zA-Z0-9-]+", owner):
+        raise ValueError(f"Usuário do GitHub inválido: {owner!r}")
+    path = f"/users/{owner}/repos?type=owner&sort=created&direction=desc"
+    return [repository for repository in github_pages(path) if is_public(repository)]
