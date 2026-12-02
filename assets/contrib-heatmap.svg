@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="246" viewBox="0 0 760 246" role="img" aria-labelledby="title description" xml:lang="pt-BR">
   <title id="title">Calendário de contribuições</title>
-  <desc id="description">97 contribuições em 19 dias ativos, de 30/11/2025 a 01/12/2026.</desc>
+  <desc id="description">98 contribuições em 19 dias ativos, de 30/11/2025 a 02/12/2026.</desc>
   <style>
     text {
       font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
@@ -25,7 +25,7 @@
   <text x="60" y="24" fill="#a8b7c7" font-size="12">heatxfps@github:~$ ./contribuicoes</text>
   <text x="23" y="71" fill="#edf2f8" font-size="25" font-weight="700">Contribuições</text>
   <text x="24" y="90" fill="#a8b7c7" font-size="12">Últimos 12 meses</text>
-  <text x="738" y="71" fill="#8ee9b6" font-size="27" font-weight="700" text-anchor="end">97</text>
+  <text x="738" y="71" fill="#8ee9b6" font-size="27" font-weight="700" text-anchor="end">98</text>
   <text x="738" y="90" fill="#a8b7c7" font-size="12" text-anchor="end">em 19 dias ativos</text>
   <g fill="#a8b7c7" font-size="10.5" aria-hidden="true">
     <text x="53" y="116">dez</text>
@@ -317,7 +317,7 @@
   <rect class="day" style="--delay:704ms" x="547" y="178" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>27/08/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:725ms" x="547" y="191" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>28/08/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:746ms" x="547" y="204" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>29/08/2026 · 0 contribuições</title></rect>
-  <rect class="day" style="--delay:635ms" x="560" y="126" width="9.5" height="9.5" rx="2.4" fill="#43b78a"><title>30/08/2026 · 5 contribuições</title></rect>
+  <rect class="day" style="--delay:635ms" x="560" y="126" width="9.5" height="9.5" rx="2.4" fill="#328266"><title>30/08/2026 · 5 contribuições</title></rect>
   <rect class="day" style="--delay:656ms" x="560" y="139" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>31/08/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:677ms" x="560" y="152" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>01/09/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:698ms" x="560" y="165" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>02/09/2026 · 0 contribuições</title></rect>
@@ -341,7 +341,7 @@
   <rect class="day" style="--delay:680ms" x="599" y="126" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>20/09/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:701ms" x="599" y="139" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>21/09/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:722ms" x="599" y="152" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>22/09/2026 · 0 contribuições</title></rect>
-  <rect class="day" style="--delay:743ms" x="599" y="165" width="9.5" height="9.5" rx="2.4" fill="#8ee9b6"><title>23/09/2026 · 7 contribuições</title></rect>
+  <rect class="day" style="--delay:743ms" x="599" y="165" width="9.5" height="9.5" rx="2.4" fill="#43b78a"><title>23/09/2026 · 7 contribuições</title></rect>
   <rect class="day" style="--delay:764ms" x="599" y="178" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>24/09/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:785ms" x="599" y="191" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>25/09/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:806ms" x="599" y="204" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>26/09/2026 · 0 contribuições</title></rect>
@@ -410,8 +410,9 @@
   <rect class="day" style="--delay:941ms" x="716" y="204" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>28/11/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:830ms" x="729" y="126" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>29/11/2026 · 0 contribuições</title></rect>
   <rect class="day" style="--delay:851ms" x="729" y="139" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>30/11/2026 · 0 contribuições</title></rect>
-  <rect class="day" style="--delay:872ms" x="729" y="152" width="9.5" height="9.5" rx="2.4" fill="#8ee9b6"><title>01/12/2026 · 9 contribuições</title></rect>
-  <text x="24" y="232" fill="#a8b7c7" font-size="11">30/11/2025 a 01/12/2026</text>
+  <rect class="day" style="--delay:872ms" x="729" y="152" width="9.5" height="9.5" rx="2.4" fill="#8ee9b6"><title>01/12/2026 · 10 contribuições</title></rect>
+  <rect class="day" style="--delay:893ms" x="729" y="165" width="9.5" height="9.5" rx="2.4" fill="#263442"><title>02/12/2026 · 0 contribuições</title></rect>
+  <text x="24" y="232" fill="#a8b7c7" font-size="11">30/11/2025 a 02/12/2026</text>
   <text x="607" y="232" fill="#a8b7c7" font-size="11">Menos</text>
   <rect x="645" y="223.75" width="9.5" height="9.5" rx="2.4" fill="#263442"/>
   <rect x="658" y="223.75" width="9.5" height="9.5" rx="2.4" fill="#255244"/>
