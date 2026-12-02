@@ -1,0 +1,38 @@
+name: Atualizar projetos em destaque
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "2-57/5 * * * *"
+
+permissions:
+  contents: write
+
+# Both profile workflows write to README.md.
+concurrency:
+  group: profile-calendar
+  cancel-in-progress: false
+
+jobs:
+  refresh-projects:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Atualizar os cartões dos projetos
+        run: |
+          python scripts/render_project_cards.py
+          git add -A -- README.md assets/projects
+          if git diff --cached --quiet; then
+            echo "Os projetos em destaque já estão atualizados."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Atualiza projetos em destaque [skip ci]'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
