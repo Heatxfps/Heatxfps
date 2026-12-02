@@ -1,9 +1,12 @@
 import argparse
 import json
+from hashlib import sha256
 from html import escape
+from urllib.error import HTTPError
+from urllib.parse import urlencode
 
 from github_repositories import REPOSITORY_NAME, github_pages, list_public_repositories
-from svg_components import INK, LINE, MINT, MUTED, ROOT, save_svg, start_svg, terminal_frame
+from svg_components import ASSETS, INK, LINE, MINT, MUTED, ROOT, save_svg, start_svg, terminal_frame
 
 WIDTH = 470
 HEIGHT = 276
@@ -23,12 +26,33 @@ ANIMATION = """
     }"""
 
 
+def latest_authored_commit(repository: str, login: str, after: str) -> str:
+    if not REPOSITORY_NAME.fullmatch(repository):
+        raise ValueError(f"O GitHub retornou um nome de repositório inválido: {repository!r}")
+    path = f"/repos/{repository}/commits"
+    if after:
+        path += "?" + urlencode({"since": after})
+
+    latest = ""
+    try:
+        for entry in github_pages(path):
+            author = (entry.get("author") or {}).get("login", "")
+            if author.casefold() == login:
+                timestamp = entry["commit"]["author"]["date"]
+                if timestamp > after:
+                    latest = max(latest, timestamp)
+    except HTTPError as error:
+        if error.code not in (404, 409, 410):
+            raise
+        return ""
+    return latest
+
+
 def latest_public_project(owner: str) -> tuple[dict | None, dict[str, str]]:
     login = owner.casefold()
     repositories = {
         str(repository["id"]): repository
         for repository in list_public_repositories(owner)
-        if repository["full_name"].casefold() != f"{login}/{login}"
     }
 
     # Keep the last confirmed push when it ages out of GitHub's activity feed.
@@ -41,6 +65,17 @@ def latest_public_project(owner: str) -> tuple[dict | None, dict[str, str]]:
         timestamp = event["created_at"]
         if repo_id in repositories and timestamp > activity.get(repo_id, ""):
             activity[repo_id] = timestamp
+
+    # The public event feed can lag behind commits that are already visible.
+    newest = max(activity.values(), default="")
+    candidates = sorted(repositories.items(), key=lambda item: item[1].get("pushed_at") or "", reverse=True)
+    for repo_id, repository in candidates:
+        if (repository.get("pushed_at") or "") <= newest:
+            break
+        timestamp = latest_authored_commit(repository["full_name"], login, newest)
+        if timestamp:
+            activity[repo_id] = timestamp
+            newest = timestamp
 
     latest = max(activity, key=lambda repo_id: (activity[repo_id], repo_id), default=None)
     return repositories.get(latest), activity
@@ -58,14 +93,14 @@ def project_title(repository: dict) -> str:
     return repository["name"]
 
 
-def render_readme(readme: str, project: str, repository: str | None) -> str:
+def render_readme(readme: str, project: str, repository: str | None, image_name: str) -> str:
     before, start, rest = readme.partition(PROFILE_START)
     _, end, after = rest.partition(PROFILE_END)
     if not start or not end or readme.count(PROFILE_START) != 1 or readme.count(PROFILE_END) != 1:
         raise ValueError("O README precisa ter um único bloco para a ficha PandolfiX.")
 
     alt = escape(f"PandolfiX. {' '.join(TAGLINE)} Agora, {project}.", quote=True)
-    image = f'<img src="./assets/info-card.svg" width="{WIDTH}" alt="{alt}">'
+    image = f'<img src="./assets/{image_name}" width="{WIDTH}" alt="{alt}">'
     if repository:
         if not REPOSITORY_NAME.fullmatch(repository):
             raise ValueError(f"O GitHub retornou um nome de repositório inválido: {repository!r}")
@@ -109,9 +144,15 @@ def main() -> None:
     repository, activity = latest_public_project(args.usuario)
     project = project_title(repository) if repository else "Nenhum envio público registrado"
     destination = repository["full_name"] if repository else None
-    readme = render_readme(README.read_text(encoding="utf-8"), project, destination)
+    card = render_card(project, linked=destination is not None)
+    # A different image URL keeps older cached artwork paired with its original link.
+    revision = sha256(card.encode("utf-8")).hexdigest()[:16]
+    image_name = f"profile/info-card-{revision}.svg"
+    readme = render_readme(README.read_text(encoding="utf-8"), project, destination, image_name)
 
-    save_svg("info-card.svg", render_card(project, linked=destination is not None))
+    (ASSETS / "profile").mkdir(parents=True, exist_ok=True)
+    save_svg(image_name, card)
+    save_svg("info-card.svg", card)
     ACTIVITY.write_text(json.dumps(activity, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     README.write_text(readme, encoding="utf-8", newline="\n")
     print(f"Projeto no AGORA: {project}")

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="470" height="284" viewBox="0 -4 470 284" role="img" aria-labelledby="title description" xml:lang="pt-BR">
   <title id="title">PandolfiX</title>
-  <desc id="description">Connecting ideas. Architecting systems. Building possibilities. Agora, Barbearia Roque.</desc>
+  <desc id="description">Connecting ideas. Architecting systems. Building possibilities. Agora, Heatxfps.</desc>
   <style>
     text {
       font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
@@ -31,6 +31,6 @@
   <path d="M30 183.5H440" stroke="#303e4d"/>
   <g class="reveal" style="--delay:380ms">
     <text x="31" y="210" fill="#8ee9b6" font-size="13" font-weight="700" letter-spacing="1.4">AGORA</text>
-    <text x="31" y="238" fill="#8ee9b6" font-size="16" text-decoration="underline">Barbearia Roque</text>
+    <text x="31" y="238" fill="#8ee9b6" font-size="16" text-decoration="underline">Heatxfps</text>
   </g>
 </svg>

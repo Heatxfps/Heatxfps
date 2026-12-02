@@ -54,7 +54,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           python scripts/make_info_card.py "$GITHUB_REPOSITORY_OWNER"
-          git add -- README.md assets/info-card.svg data/project-activity.json
+          git add -- README.md assets/info-card.svg assets/profile data/project-activity.json
       - name: Conferir avatar do GitHub
         id: avatar
         if: ${{ !cancelled() }}
