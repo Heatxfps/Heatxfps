@@ -5,7 +5,7 @@
 <p align="center">
   <img src="./assets/avatar-ascii.svg" width="282" alt="Retrato em ASCII do avatar de PandolfiX">
   <!-- profile-card:start -->
-  <a href="https://github.com/Heatxfps/Heatxfps" title="Abrir Heatxfps no GitHub"><img src="./assets/profile/info-card-0612f4c7b92eae22.svg" width="470" alt="PandolfiX. Connecting ideas. Architecting systems. Building possibilities. Agora, Heatxfps."></a>
+  <a href="https://github.com/Heatxfps/bloqueio" title="Abrir Bloqueio no GitHub"><img src="./assets/profile/info-card-29d7c27cfac06b55.svg" width="470" alt="PandolfiX. Connecting ideas. Architecting systems. Building possibilities. Agora, Bloqueio."></a>
   <!-- profile-card:end -->
 </p>
 
