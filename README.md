@@ -16,7 +16,6 @@
 
 <p align="center">
   <a href="https://github.com/Heatxfps/bloqueio"><img src="./assets/projects/project-bloqueio.svg" width="376" alt="Bloqueio · App Android para limitar Reels e Shorts e manter o foco."></a>
-  <a href="https://github.com/Heatxfps/barbearia-roque"><img src="./assets/projects/project-barbearia-roque.svg" width="376" alt="Barbearia Roque · Aplicativo web instalável para a Barbearia Roque, em Nova Venécia."></a>
 </p>
 
 <!-- featured-projects:end -->
